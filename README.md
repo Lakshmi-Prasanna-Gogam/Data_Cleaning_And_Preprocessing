@@ -1,6 +1,6 @@
 Objective
-
 Learn how to clean and prepare raw data for machine learning by handling missing values, encoding categorical features, scaling, and removing outliers.
+
 Tools & Libraries
 
 Python
